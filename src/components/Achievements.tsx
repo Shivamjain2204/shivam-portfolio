@@ -15,6 +15,15 @@ const achievements = [
     description: "Worked with Textbase, a framework for building AI chatbots that poses relevant follow-up questions, and offer suggestions by searching through database.",
     icon: Trophy
   },
+  {
+    id: 1,
+    title: "Arcot Group",
+    event: "Arcot Group Xcel-Silver Club",
+    date: "03/2026",
+    location: "Navi Mumbai, India",
+    description: "Awarded for consistent high performance, strong ownership, and effective cross-team collaboration as part of the Arcot Group Xcel Silver Club.",
+    icon: Trophy
+  },
 ];
 
 const Achievements = () => {

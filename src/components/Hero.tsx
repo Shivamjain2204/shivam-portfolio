@@ -116,7 +116,7 @@ const Hero = () => {
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Results-oriented Frontend Developer👨🏻‍💻 with expertise in React🕸️ and Next.js, building scalable, AI-powered web applications that enhance user experiences and drive growth.
+              Results-oriented Software Engineer👨🏻‍💻 with 3+ years of experience building scalable, user-centric web applications. Proficient in React🕸️, Next.js and TypeScript, specializing in AI-powered platforms used by 2,000+ users. Strong in team leadership, cross-functional collaboration, and delivering business-driven solutions.
             </motion.p>
             
             <motion.div 
@@ -183,7 +183,7 @@ const Hero = () => {
                     <span className="text-orange-600 dark:text-orange-400">title</span>: <span className="text-green-600 dark:text-green-400">'Software Engineer'</span>,
                   </div>
                   <div>
-                    <span className="text-orange-600 dark:text-orange-400">location</span>: <span className="text-green-600 dark:text-green-400">'Navi Mumbai, India'</span>,
+                    <span className="text-orange-600 dark:text-orange-400">location</span>: <span className="text-green-600 dark:text-green-400">'Bengaluru, India'</span>,
                   </div>
                   <div>
                     <span className="text-orange-600 dark:text-orange-400">skills</span>: [

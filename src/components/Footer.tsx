@@ -162,7 +162,7 @@ const Footer = () => {
               >
                 <p>jainshivam2204@gmail.com</p>
                 <p>+91 7620150801</p>
-                <p>Navi Mumbai, India</p>
+                <p>Bengaluru, India</p>
               </motion.div>
             </div>
           </div>
@@ -188,7 +188,7 @@ const Footer = () => {
             >
               <Heart size={16} style={{ color: contactColor }} />
             </motion.span> 
-            in Navi Mumbai, India
+            in Bengaluru, India
           </p>
         </motion.div>
       </div>

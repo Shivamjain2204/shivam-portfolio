@@ -129,7 +129,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h4 className="font-medium text-lg">Location</h4>
-                    <p className="text-muted-foreground">Navi Mumbai, Maharashtra, India</p>
+                    <p className="text-muted-foreground">Bengaluru, India</p>
                   </div>
                 </motion.div>
               </div>

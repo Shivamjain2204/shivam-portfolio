@@ -41,10 +41,10 @@ const experiences = [
   {
     id: "arcitech",
     company: "Arcitech",
-    title: "Project Lead",
-    period: "02/2025 – Present",
+    title: "Frontend Lead",
+    period: "02/2025 – 11/2026",
     startDate: "01/2025",
-    endDate: "Present",
+    endDate: "11/2026",
     location: "Navi Mumbai, India",
     isInternship: false,
     responsibilities: [
