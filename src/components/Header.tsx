@@ -106,7 +106,7 @@ const Header = () => {
             </motion.button>
             
             <motion.a 
-              href="https://drive.google.com/file/d/1yUasuEUKvN1QaUzR2wtmP5HB10wOrl8E/view?usp=sharing"
+              href="https://drive.google.com/file/d/1z8gHPw5vFzyRTKKQ9LliJdVTvbSWzgsN/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 bg-primary/10 text-primary border border-primary/30 rounded-lg flex items-center gap-2 hover:bg-primary/20 transition-all duration-300 group"
@@ -236,7 +236,7 @@ const Header = () => {
                   transition={{ delay: 0.5, duration: 0.3 }}
                 >
                   <a 
-                    href="https://drive.google.com/file/d/1yUasuEUKvN1QaUzR2wtmP5HB10wOrl8E/view?usp=sharing" 
+                    href="https://drive.google.com/file/d/1z8gHPw5vFzyRTKKQ9LliJdVTvbSWzgsN/view?usp=sharing" 
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-6 py-3 bg-primary/10 text-primary border border-primary/30 rounded-lg flex items-center gap-2 hover:bg-primary/20 transition-colors"

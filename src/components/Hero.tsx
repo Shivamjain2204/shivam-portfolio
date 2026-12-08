@@ -88,7 +88,7 @@ const Hero = () => {
                   transition={{ duration: 0.6 }}
                   style={{ backgroundImage: `linear-gradient(to right, ${heroColor}, ${heroColor}70)` }}
                 >
-                  Front
+                  Full
                 </motion.span>
                 <motion.span 
                   className="block"
@@ -96,7 +96,7 @@ const Hero = () => {
                   animate={{ x: 0, opacity: 1 }}
                   transition={{ duration: 0.6, delay: 0.1 }}
                 >
-                  End
+                  Stack
                 </motion.span>
                 <motion.span 
                   className="block"

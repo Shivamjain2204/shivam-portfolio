@@ -1,4 +1,4 @@
-import { ExternalLink, Github, Chrome, Code, Database, Library, ShoppingBag, Worm, Music, Film, Gamepad2, Newspaper, CodeXml } from "lucide-react";
+import { ExternalLink, Github, Chrome, Code, Database, Library, ShoppingBag, Worm, Music, Film, Gamepad2, Newspaper, CodeXml, Trophy } from "lucide-react";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -12,6 +12,14 @@ const Projects = () => {
 
   const personalProjects = [
     {
+      title: "Quiz Battle",
+      description: "A competitive quiz game where players go head-to-head answering questions to test their knowledge and climb the scoreboard.",
+      tech: ["React", "Tailwind CSS", "Supabase"],
+      icon: Trophy,
+      color: "bg-blue-600",
+      link: "https://quizbattle-live.vercel.app/"
+    },
+    {
       title: "CodeSphere",
       description: "A platform offering practical courses to build essential professional skills and boost career growth.",
       tech: ["Next.js", "TypeScript"],
@@ -19,14 +27,14 @@ const Projects = () => {
       color: "bg-blue-600",
       link: "https://nextjs-project-theta-taupe.vercel.app/"
     },
-    {
-      title: "Snake Game",
-      description: "The player controls a snake that moves around, eats food to grow longer, and avoids walls or its own tail.",
-      tech: ["HTML", "CSS", "JavaScript"],
-      icon: Gamepad2,
-      color: "bg-purple-600",
-      link: "https://snake-game-topaz.vercel.app/"
-    },
+    // {
+    //   title: "Snake Game",
+    //   description: "The player controls a snake that moves around, eats food to grow longer, and avoids walls or its own tail.",
+    //   tech: ["HTML", "CSS", "JavaScript"],
+    //   icon: Gamepad2,
+    //   color: "bg-purple-600",
+    //   link: "https://snake-game-topaz.vercel.app/"
+    // },
     {
       title: "MyBlog",
       description: "A simple and intuitive app to share your thoughts and creativity effortlessly online with a global audience every day",
