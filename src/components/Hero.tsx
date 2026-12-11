@@ -193,9 +193,18 @@ const Hero = () => {
                     <span className="text-green-600 dark:text-green-400">'Next.js'</span>,{" "}
                     <span className="text-green-600 dark:text-green-400">'React Native'</span>,{" "}
                   </div>
-                  <div className="pl-6">
+                  {/* <div className="pl-6">
                     <span className="text-green-600 dark:text-green-400">'TypeScript'</span>,{" "}
                     <span className="text-green-600 dark:text-green-400">'UI/UX'</span>,{" "}
+                  </div> */}
+                  <div className="pl-6">
+                    <span className="text-green-600 dark:text-green-400">'Node.js'</span>,{" "}
+                    <span className="text-green-600 dark:text-green-400">'Express.js'</span>,{" "}
+                    <span className="text-green-600 dark:text-green-400">'MongoDB'</span>,{" "}
+                  </div>
+                  <div className="pl-6">
+                    <span className="text-green-600 dark:text-green-400">'MySQL'</span>,{" "}
+                    <span className="text-green-600 dark:text-green-400">'REST APIs'</span>,{" "}
                     <span className="text-green-600 dark:text-green-400">'Problem Solving'</span>
                   </div>
                   <div>

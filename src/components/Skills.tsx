@@ -28,7 +28,7 @@ const Skills = () => {
       name: "Backend",
       icon: Server,
       color: "#10B981", // emerald
-      skills: [ "Cloud Functions", "Node.js", "Express.js",  "RESTful APIs"],
+      skills: [ "Cloud Functions", "Node.js", "Express.js",  "RESTful APIs", "Supabase"],
       description: "Technologies I employ to build robust and scalable server-side applications."
     },
     {
